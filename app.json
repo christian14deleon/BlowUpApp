@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Blow Up",
+    "slug": "blowup-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "blowup",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#08070C"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.blowup"
+    },
+    "android": {
+      "package": "com.example.blowup",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#08070C"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
